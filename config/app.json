@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "IndoBlox",
+  "packageName": "com.web2apk.indobloxkwns",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "camera",
+    "video",
+    "file_manager"
+  ]
 }
